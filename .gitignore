@@ -1,0 +1,19 @@
+﻿# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Angular
+frontend/node_modules/
+frontend/.angular/
+frontend/dist/
+frontend/build_error*.log
+
+# Spring Boot / Maven
+backend/target/
+
+# Env
+.env
