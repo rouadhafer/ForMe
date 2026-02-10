@@ -1,0 +1,23 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+@import "./assets/mentor/vendor/aos/aos.css";
+@import "./assets/mentor/vendor/glightbox/css/glightbox.min.css";
+@import "./assets/mentor/vendor/swiper/swiper-bundle.min.css";
+@import "./assets/mentor/css/main.css";
+
+/* Fix Mentor navbar button alignment */
+
+
+.header .btn-get-started {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 22px;
+  border-radius: 50px;
+  white-space: nowrap;
+}
+
+/* Ensure spacing from nav links */
+.header-auth {
+  margin-left: 1rem;
+}

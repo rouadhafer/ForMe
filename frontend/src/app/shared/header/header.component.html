@@ -1,0 +1,89 @@
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+    <!-- Logo -->
+    <a routerLink="/" class="logo d-flex align-items-center me-auto">
+      <h1 class="sitename">ForMe</h1>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li>
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+            Home
+          </a>
+        </li>
+
+        <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+        <li><a routerLink="/courses" routerLinkActive="active">Courses</a></li>
+        <li><a routerLink="/trainers" routerLinkActive="active">Trainers</a></li>
+        <li><a routerLink="/events" routerLinkActive="active">Events</a></li>
+        <li><a routerLink="/pricing" routerLinkActive="active">Pricing</a></li>
+
+        <!-- Dropdown -->
+        <li class="dropdown">
+          <a href="#" (click)="$event.preventDefault()">
+            <span>Dropdown</span>
+            <i class="bi bi-chevron-down toggle-dropdown"></i>
+          </a>
+          <ul>
+            <li><a routerLink="/dropdown-1">Dropdown 1</a></li>
+
+            <li class="dropdown">
+              <a href="#" (click)="$event.preventDefault()">
+                <span>Deep Dropdown</span>
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+              <ul>
+                <li><a routerLink="/deep-1">Deep Dropdown 1</a></li>
+                <li><a routerLink="/deep-2">Deep Dropdown 2</a></li>
+                <li><a routerLink="/deep-3">Deep Dropdown 3</a></li>
+                <li><a routerLink="/deep-4">Deep Dropdown 4</a></li>
+                <li><a routerLink="/deep-5">Deep Dropdown 5</a></li>
+              </ul>
+            </li>
+
+            <li><a routerLink="/dropdown-2">Dropdown 2</a></li>
+            <li><a routerLink="/dropdown-3">Dropdown 3</a></li>
+            <li><a routerLink="/dropdown-4">Dropdown 4</a></li>
+          </ul>
+        </li>
+
+        <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
+      </ul>
+
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <!-- Logged OUT -->
+<a
+  *ngIf="!(isLoggedIn$ | async)"
+  routerLink="/login"
+  class="btn-get-started ms-3"
+>
+  Get Started
+</a>
+
+<!-- Logged IN -->
+<div
+  *ngIf="(isLoggedIn$ | async)"
+  class="header-auth d-flex align-items-center ms-3"
+>
+  <a routerLink="/profile" class="btn-get-started me-2">
+    My Profile
+  </a>
+
+  <button
+    type="button"
+    class="btn btn-outline-secondary btn-sm rounded-pill"
+    (click)="logout()"
+  >
+    Logout
+  </button>
+</div>
+
+
+
+  </div>
+</header>
